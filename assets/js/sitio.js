@@ -7,7 +7,7 @@
 (function () {
   'use strict';
 
-  var RUTA_DATOS = 'datos/noticias.json';
+  var RUTA_DATOS = 'datos/noticias.json?v=' + Date.now();
   var datos = null;
 
   /* ------------------------------------------------------------
